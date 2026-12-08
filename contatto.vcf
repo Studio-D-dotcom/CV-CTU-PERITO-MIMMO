@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+N:D'Acquisto;Domenico;;Dott.;
+FN:Domenico D'Acquisto
+ORG:Studio D - Dottori Commercialisti
+TITLE:Dottore Commercialista - CTU e Perito
+TEL;TYPE=WORK,VOICE:+39 081 19751643
+TEL;TYPE=CELL:+39 340 2752786
+EMAIL;TYPE=WORK:m.dacquisto@studiodcommercialisti.it
+ADR;TYPE=WORK:;;Viale Olimpico 182;Aversa;CE;81031;Italia
+URL:https://www.studiodcommercialisti.it
+END:VCARD
